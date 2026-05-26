@@ -1,0 +1,8 @@
+digraph {
+	node [shape=circle]
+	2005566652816 [label=20 fillcolor=black fontcolor=white style=filled]
+	2005566652816 -> 2005566117200 [label=E]
+	2005566117200 [label=10 fillcolor=black fontcolor=white style=filled]
+	2005566652816 -> 2005566652496 [label=D]
+	2005566652496 [label=40 fillcolor=black fontcolor=white style=filled]
+}
